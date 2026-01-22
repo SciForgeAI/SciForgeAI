@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+.env
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+ruff_cache/
+
+# Local DB / artifacts
+*.db
+*.sqlite
+*.log
+runs/
+artifacts/
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/

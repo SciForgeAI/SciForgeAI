@@ -1,0 +1,3 @@
+{"query":"Create a QC workflow for benzene using DFT (PBE0)."}
+{"query":"SMILES: CCO"}
+{"query":"Fit Arrhenius { \"T_kelvin\":[298,308,318,328], \"k\":[0.12,0.22,0.41,0.70] }"}
